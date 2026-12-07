@@ -1,0 +1,8 @@
+sqlalchemy
+pydantic
+langgraph
+langchain-google-genai
+python-dotenv
+fastapi
+uvicorn
+httpx
